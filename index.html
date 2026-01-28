@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Blog preview card</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* Only load what the style guide requires: 500 + 800 */
+      @font-face {
+        font-family: "Figtree";
+        src: url("./assets/fonts/static/Figtree-Medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Figtree";
+        src: url("./assets/fonts/static/Figtree-ExtraBold.ttf") format("truetype");
+        font-weight: 800;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      body {
+        font-family: "Figtree", sans-serif;
+      }
+    </style>
+  </head>
+
+  <!-- Center the card properly; do NOT limit body width to 1440px -->
+  <body class="min-h-screen grid place-items-center bg-[hsl(47_88%_63%)] p-6">
+    <!-- Single centered card -->
+    <article
+      class="w-[327px] sm:w-[384px] rounded-2xl bg-white border border-[hsl(0_0%_7%)] shadow-[8px_8px_0_0_hsl(0_0%_7%)] p-6"
+    >
+      <!-- Image -->
+      <img
+        src="./assets/images/illustration-article.svg"
+        alt="Illustration for the article"
+        class="w-full rounded-xl"
+      />
+
+      <!-- Content -->
+      <div class="mt-6">
+        <!-- Category tag (not a heading) -->
+        <p
+          class="inline-block rounded px-3 py-1 text-sm font-extrabold text-[hsl(0_0%_7%)] bg-[hsl(47_88%_63%)]"
+        >
+          Learning
+        </p>
+
+        <!-- Date using <time> -->
+        <p class="mt-3 text-sm font-medium text-[hsl(0_0%_7%)]">
+          <time datetime="2026-01-25">Published 25 Jan 2026</time>
+        </p>
+
+        <!-- Main title IS the heading -->
+        <h1
+          class="mt-3 text-xl font-extrabold text-[hsl(0_0%_7%)] hover:text-[hsl(47_88%_63%)] transition-colors"
+        >
+          HTML &amp; CSS foundations
+        </h1>
+
+        <p class="mt-3 text-base font-medium text-[hsl(0_0%_42%)] leading-relaxed">
+          These languages are the backbone of every website, defining structure,
+          content and presentation.
+        </p>
+
+        <!-- Author -->
+        <figure class="mt-6 flex items-center gap-3">
+          <img
+            src="./assets/images/image-avatar.webp"
+            alt="Greg Hooper"
+            class="w-8 h-8"
+          />
+          <figcaption class="text-sm font-extrabold text-[hsl(0_0%_7%)]">
+            Greg Hooper
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="mt-8 text-center text-[11px] text-[hsl(0_0%_7%)]">
+      Challenge by
+      <a
+        class="underline"
+        href="https://www.frontendmentor.io?ref=challenge"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Frontend Mentor
+      </a>.
+      Coded by
+      <a
+        class="underline"
+        href="https://github.com/ChikamsoDev"
+        target="_blank"
+        rel="noreferrer"
+      >
+        ChikamsoDev
+      </a>.
+    </footer>
+  </body>
+</html>
